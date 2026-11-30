@@ -5,21 +5,27 @@
     <description>Updates for Personal Ledger on Windows.</description>
     <language>en</language>
     <item>
-      <title>Version 1.0.10</title>
+      <title>Version 1.0.11</title>
       <description><![CDATA[
-        <h3>What's new in 1.0.10</h3>
+        <h3>What's new in 1.0.11</h3>
         <ul>
-          <li>More PDF export formatting options</li>
+          <li>Choose what the chart of accounts shows: under Hide, tick closed accounts, zero balances, accounts never used or system accounts. "Show all" brings everything back.</li>
+          <li>When printing or saving the chart of accounts, pick the class and what to hide for that printout, starting from what's on screen.</li>
+          <li>The chart of accounts remembers how you like it: a view you print or save most often becomes the one it opens on, or set one yourself with "Make this the default view".</li>
+          <li>Make all text in the app larger or smaller, from 90% to 130%, in Settings → Preferences.</li>
+          <li>Turn on Bolder text for easier reading: every text gets a step heavier, and headings stay heavier than the text under them.</li>
+          <li>Account pages always add up posted amounts, so balances are always right. "With entered" now shows what each line was entered as, and its rate, beside the posted amounts.</li>
+          <li>See an account's balance in the currency its entries were entered in: "Balance at a rate" converts the balance at a rate you type, such as today's. It starts from the last rate used and remembers yours for each account.</li>
         </ul>
       ]]></description>
-      <pubDate>Thu, 26 Nov 2026 05:06:50 +0000</pubDate>
-      <enclosure url="https://github.com/ibrah006/personal_ledger-releases/releases/download/v1.0.10/personal_ledger-1.0.10-windows-setup.exe"
+      <pubDate>Mon, 30 Nov 2026 05:46:45 +0000</pubDate>
+      <enclosure url="https://github.com/ibrah006/personal_ledger-releases/releases/download/v1.0.11/personal_ledger-1.0.11-windows-setup.exe"
                  sparkle:os="windows"
-                 sparkle:version="1.0.10+1"
-                 sparkle:shortVersionString="1.0.10"
-                 sparkle:dsaSignature="MD0CHET7e3GwE0z3dt1MtMRGjnJhBbaT2T3RxdnYtUUCHQCxVFBj1KjGCIHakbspsll2F0Q5D8SGr0o0UX48"
+                 sparkle:version="1.0.11+1"
+                 sparkle:shortVersionString="1.0.11"
+                 sparkle:dsaSignature="MD0CHGbMHkniQHUDY+4inn8Tl9R5FHKt3VJng3TnLmMCHQCnTS0Aj6rFkyaEV6iSopFoPR/4q7z4hBjnLJIj"
                  sparkle:installerArguments="/SILENT /SP- /NOCANCEL"
-                 length="16411299"
+                 length="16426650"
                  type="application/octet-stream"/>
     </item>
   </channel>
